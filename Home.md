@@ -5,10 +5,10 @@ Liste des providers supportés
 * www.qoqa.ch
 * www.qwine.ch
 * www.digitec.ch
+* www.qsport.ch
 
 Liste des providers à supporter
 
-* www.qsport.ch
 * www.qooking.ch
 * www.realdeals.ch
 * www.qblog.ch
