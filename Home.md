@@ -6,10 +6,10 @@ Liste des providers supportés
 * www.qwine.ch
 * www.digitec.ch
 * www.qsport.ch
+* www.qooking.ch
 
 Liste des providers à supporter
 
-* www.qooking.ch
 * www.realdeals.ch
 * www.qblog.ch
 * www.topdeal.ch
