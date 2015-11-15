@@ -11,7 +11,6 @@ Liste des providers supportés
 Liste des providers à supporter
 
 * www.realdeals.ch
-* www.qblog.ch
 * www.topdeal.ch
 * www.grooptoo.com
 * www.my-store.ch
