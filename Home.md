@@ -1,9 +1,13 @@
 Welcome to the SwissDeals wiki!
 
-Liste des providers
+Liste des providers supportés
 
 * www.qoqa.ch
 * www.qwine.ch
+* www.digitec.ch
+
+Liste des providers à supporter
+
 * www.qsport.ch
 * www.qooking.ch
 * www.realdeals.ch
