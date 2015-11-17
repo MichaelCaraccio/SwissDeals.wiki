@@ -21,3 +21,6 @@ Providers to support:
 
 Unsupported providers:
 * www.microspot.ch (deals are showed as images)
+
+New features:
+* Add category field in provider's table in order to group them into different categories in PopUpView. (Example: Computer, Home, etc)
