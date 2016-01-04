@@ -9,7 +9,7 @@ Supported providers:
 * www.qooking.ch
 * www.topdeal.ch
 
-Providers to support:
+Coming soon:
 
 * www.realdeals.ch
 * www.grooptoo.com
@@ -22,5 +22,7 @@ Providers to support:
 Unsupported providers:
 * www.microspot.ch (deals are showed as images)
 
-New features:
+Todo:
 * Add category field in provider's table in order to group them into different categories in PopUpView. (Example: Computer, Home, etc)
+* Refresh button (localy)
+* Remote deals/providers
